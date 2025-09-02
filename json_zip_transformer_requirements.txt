@@ -1,0 +1,31 @@
+# JSON Zip Transformer Requirements
+# This application uses only Python standard library modules
+
+# Required Python version: 3.6+
+# The application is built using only standard library modules to ensure maximum compatibility
+
+# Standard library modules used:
+# - tkinter (GUI framework)
+# - zipfile (zip file handling)
+# - json (JSON parsing and generation)
+# - os (operating system interface)
+# - tempfile (temporary directory creation)
+# - shutil (high-level file operations)
+# - threading (background processing)
+# - typing (type hints)
+# - pathlib (path manipulation)
+# - traceback (error reporting)
+# - datetime (timestamp formatting)
+
+# No external dependencies required!
+# Simply run: python json_zip_transformer.py
+
+# Optional: For better performance with large files, consider:
+# - psutil (for system resource monitoring) - pip install psutil
+# - tqdm (for enhanced progress bars) - pip install tqdm
+
+# Development dependencies (optional):
+# - black (code formatting) - pip install black
+# - mypy (type checking) - pip install mypy
+# - pytest (testing framework) - pip install pytest
+
